@@ -17,31 +17,31 @@
     "budget": "npm run build && node scripts/bundle-budget.mjs"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.104.1",
-    "@vercel/functions": "^3.9.11",
-    "@vercel/speed-insights": "^2.0.0",
-    "lucide-react": "^1.50.0",
-    "react": "^19.2.8",
-    "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.4",
-    "zustand": "^5.0.15"
+    "@tanstack/react-query": "^5.108.8",
+    "@vercel/functions": "^4.0.4",
+    "@vercel/speed-insights": "^2.1.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.7",
-    "@types/node": "^26.6.4",
-    "@types/react": "^19.2.18",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.2.7",
-    "@vitejs/plugin-react": "^6.1.1",
-    "jsdom": "^30.1.2",
-    "oxlint": "^1.81.0",
-    "prettier": "^3.9.9",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.3.0",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "tailwindcss": "^4.3.3",
-    "typescript": "~7.0.2",
-    "vite": "^8.3.2",
-    "vitest": "^5.0.3"
+    "typescript": "~7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   }
 }
